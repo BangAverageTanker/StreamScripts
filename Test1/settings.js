@@ -1,0 +1,22 @@
+﻿var settings = {
+  "session_stats_timer": "300",
+  "broadcaster_id": "80515877",
+  "stream_start_main_scene": "2 WOT Stream",
+  "stream_start_switch_scene": "0 WOT Stream Start 3.1",
+  "scenes_my_wot_scene": "2 WOT Stream",
+  "session_stats_container_source": "Sess-WN8",
+  "expires_at": 1780778253,
+  "access_token": "97nvrfkrt59mck7yb11c80vsd9wvsm",
+  "stream_start_switch_time": 300,
+  "stream_start_intro_source": "StandbyForAction",
+  "session_stats_source": "OldStyle",
+  "display_session_stats": true,
+  "client_secret": "6d6s8p9o8otgwj38opidwgmvcqlm58",
+  "expires_in": 15174,
+  "refresh_token": "ifgudd3vngiguz1corhcxjsxc0w7j2j65hqouhlmlka666d17m",
+  "client_id": "tf3ifjholb0cms0u8t8dw26hb00fwm",
+  "stream_start_mic_to_mute": "#3 Mic/Aux",
+  "stream_start_mic_mute_source": "Mic Muted",
+  "stream_start_initial_scene": "0 WOT Stream Start 3",
+  "bit_girls_promo_source": "BitGirlsPromo"
+};

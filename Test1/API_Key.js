@@ -1,0 +1,1 @@
+﻿var API_Key = "fe5e4ab7fe7440469ef81a0a5caab593"; var API_Socket = " ws://127.0.0.1:3337/streamlabs";
